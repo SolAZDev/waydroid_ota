@@ -1,6 +1,15 @@
 {
     "response": [
         {
+            "datetime": 1795875964,
+            "filename": "eos-v4.5.1-t-20261128-MAINLINE-waydroid_arm64-vendor.zip",
+            "id": "2c5a43133570e731754477d95134eda199e977537efa27bd7c4bba504ec112cc",
+            "romtype": "MAINLINE",
+            "size": 136314798,
+            "url": "https://github.com/SolAZDev/waydroid_ota/releases/download/eos-20261128-1795875964/eos-v4.5.1-t-20261128-MAINLINE-waydroid_arm64-vendor.zip",
+            "version": "v4.5.1-t"
+        },
+        {
             "datetime": 1795107059,
             "filename": "eos-v4.4.2-t-20261119-MAINLINE-waydroid_arm64-vendor.zip",
             "id": "d261754f26b1d6b761fe7066c8c7065d1ba33664a140b3a6fee294781a3db1e1",

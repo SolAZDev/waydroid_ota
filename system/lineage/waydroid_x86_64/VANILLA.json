@@ -1,6 +1,15 @@
 {
     "response": [
         {
+            "datetime": 1795875964,
+            "filename": "eos-v4.5.1-t-20261128-VANILLA-waydroid_x86_64-system.zip",
+            "id": "d9ff1e2968db5b350ca8f960fdcac118cade1a92e5b3e733b184a9193e864db7",
+            "romtype": "VANILLA",
+            "size": 1262155064,
+            "url": "https://github.com/SolAZDev/waydroid_ota/releases/download/eos-20261128-1795875964/eos-v4.5.1-t-20261128-VANILLA-waydroid_x86_64-system.zip",
+            "version": "v4.5.1-t"
+        },
+        {
             "datetime": 1795107059,
             "filename": "eos-v4.4.2-t-20261119-VANILLA-waydroid_x86_64-system.zip",
             "id": "490249bfb1a3339e31060a3a0a64ffd9a881ae9c7cd4c79541df1bfc17678cf7",
